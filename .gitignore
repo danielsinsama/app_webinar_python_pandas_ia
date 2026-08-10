@@ -1,0 +1,15 @@
+# Entorno y credenciales — nunca deben subirse
+.envrc
+.venv/
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Archivos generados por el script (se regeneran corriendo el código)
+ventas.csv
+reporte_ventas.xlsx
+resumen_ia.txt
